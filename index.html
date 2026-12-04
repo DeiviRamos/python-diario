@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>python-diario · Panel</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --line:#2a2f3a; --text:#e6e8ec; --muted:#8b93a3; --accent:#4f8cff; --ok:#3fb950; --warn:#d29922; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f6f7f9; --card:#fff; --line:#e2e5ea; --text:#1b1f27; --muted:#5d6675; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width:960px; margin:0 auto; padding:28px 18px 60px; }
+  h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:15px; margin:28px 0 10px; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
+  .sub { color:var(--muted); font-size:14px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-top:18px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .kpi .v { font-size:24px; font-weight:700; font-variant-numeric:tabular-nums; } .kpi .l { font-size:12px; color:var(--muted); margin-top:2px; }
+  .bar { height:8px; background:var(--line); border-radius:99px; overflow:hidden; } .bar > i { display:block; height:100%; background:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .mod { display:grid; grid-template-columns:34px 1fr 70px; gap:10px; align-items:center; padding:7px 0; border-bottom:1px solid var(--line); font-size:14px; }
+  .mod:last-child { border-bottom:0; } .mod .n { color:var(--muted); font-variant-numeric:tabular-nums; } .mod .c { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; font-size:13px; }
+  .fase { font-size:13px; font-weight:600; margin:14px 0 4px; color:var(--accent); }
+  table { width:100%; border-collapse:collapse; font-size:13px; } th,td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); } th { color:var(--muted); font-weight:600; }
+  .empty { color:var(--muted); font-size:14px; }
+  .dots { display:flex; flex-wrap:wrap; gap:4px; } .dot { width:14px; height:14px; border-radius:3px; background:var(--line); } .dot.ok { background:var(--ok); } .dot.no { background:var(--warn); }
+</style>
+</head>
+<body>
+<main>
+  <h1>🐍 python-diario</h1>
+  <div class="sub" id="sub">Cargando…</div>
+  <div class="kpis" id="kpis"></div>
+
+  <h2>Avance total</h2>
+  <div class="card"><div class="bar"><i id="totalbar" style="width:0"></i></div><div class="sub" id="totaltxt" style="margin-top:8px"></div></div>
+
+  <h2>Últimos días</h2>
+  <div class="card"><div class="dots" id="dots"></div><div class="sub" style="margin-top:8px">🟩 respondido · 🟨 pendiente</div></div>
+
+  <h2>Errores en repaso</h2>
+  <div class="card" id="errores"></div>
+
+  <h2>Módulos</h2>
+  <div class="card" id="mods"></div>
+</main>
+<script>
+fetch('estado.json?' + Date.now()).then(r => r.json()).then(e => {
+  const done = e.modulos.reduce((s, m) => s + (m.dominados || []).length, 0);
+  const pct = e.total_lecciones ? Math.round(done / e.total_lecciones * 100) : 0;
+  document.getElementById('sub').textContent = `Lección actual: ${e.leccion_actual} · ${e.fase_actual} · actualizado ${e.actualizado}`;
+  const total = e.ejercicios.correctos + e.ejercicios.incorrectos;
+  const kpis = [
+    [e.racha, 'Racha (días)'], [e.dias_totales, 'Días totales'],
+    [`${done}/${e.total_lecciones}`, 'Lecciones dominadas'],
+    [total ? Math.round(e.ejercicios.correctos / total * 100) + '%' : '—', 'Ejercicios correctos'],
+    [`${e.tickets.aprobados}/${e.tickets.asignados}`, 'Tickets aprobados'],
+    [e.casos_reales.entregados, 'Casos reales'], [e.dsa_semanal.resueltos, 'Problemas DSA'],
+    [e.errores_abiertos.length, 'Errores abiertos'],
+  ];
+  document.getElementById('kpis').innerHTML = kpis.map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+  document.getElementById('totalbar').style.width = pct + '%';
+  document.getElementById('totaltxt').textContent = `${pct}% del plan (${done} de ${e.total_lecciones} lecciones)`;
+
+  const hist = (e.historial || []).slice(-60);
+  document.getElementById('dots').innerHTML = hist.length
+    ? hist.map(h => `<span class="dot ${h.respondido ? 'ok' : 'no'}" title="${h.fecha} · ${h.leccion || h.tema || ''}"></span>`).join('')
+    : '<span class="empty">Todavía no hay sesiones.</span>';
+
+  const er = e.errores_abiertos || [];
+  document.getElementById('errores').innerHTML = er.length
+    ? `<table><tr><th>ID</th><th>Concepto</th><th>Veces</th><th>Nivel</th><th>Próximo repaso</th></tr>${er.map(x => `<tr><td>${x.id}</td><td>${x.concepto}</td><td>${x.veces}</td><td>${x.nivel}</td><td>${x.proximo_repaso}</td></tr>`).join('')}</table>`
+    : '<span class="empty">Sin errores abiertos.</span>';
+
+  let html = '', lastFase = '';
+  for (const m of e.modulos) {
+    if (m.fase !== lastFase) { html += `<div class="fase">${m.fase}</div>`; lastFase = m.fase; }
+    const d = (m.dominados || []).length, p = m.lecciones ? d / m.lecciones * 100 : 0;
+    html += `<div class="mod"><span class="n">${m.numero}</span><div><div>${m.nombre}</div><div class="bar" style="margin-top:5px"><i style="width:${p}%"></i></div></div><span class="c">${d}/${m.lecciones}</span></div>`;
+  }
+  document.getElementById('mods').innerHTML = html;
+}).catch(() => { document.getElementById('sub').textContent = 'No se pudo cargar estado.json'; });
+</script>
+</body>
+</html>

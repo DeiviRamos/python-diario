@@ -1,0 +1,327 @@
+{
+  "actualizado": "2026-12-04",
+  "leccion_actual": "1.1 Qué es un programa: compilado vs interpretado, CPython, bytecode, módulo dis",
+  "fase_actual": "Fase 1 — Fundamentos del lenguaje",
+  "racha": 0,
+  "dias_totales": 0,
+  "total_lecciones": 326,
+  "ejercicios": {
+    "correctos": 0,
+    "incorrectos": 0
+  },
+  "casos_reales": {
+    "entregados": 0
+  },
+  "tickets": {
+    "asignados": 0,
+    "aprobados": 0
+  },
+  "dsa_semanal": {
+    "resueltos": 0
+  },
+  "modulos": [
+    {
+      "numero": 1,
+      "nombre": "Cómo corre Python",
+      "fase": "Fase 1 — Fundamentos del lenguaje",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 2,
+      "nombre": "Tipos y objetos",
+      "fase": "Fase 1 — Fundamentos del lenguaje",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 3,
+      "nombre": "Control de flujo, funciones e intro a Big O",
+      "fase": "Fase 1 — Fundamentos del lenguaje",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 4,
+      "nombre": "Strings, unicode y regex",
+      "fase": "Fase 1 — Fundamentos del lenguaje",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 5,
+      "nombre": "Colecciones por dentro",
+      "fase": "Fase 1 — Fundamentos del lenguaje",
+      "lecciones": 8,
+      "dominados": []
+    },
+    {
+      "numero": 6,
+      "nombre": "Funciones a fondo",
+      "fase": "Fase 1 — Fundamentos del lenguaje",
+      "lecciones": 8,
+      "dominados": []
+    },
+    {
+      "numero": 7,
+      "nombre": "Iteración",
+      "fase": "Fase 1 — Fundamentos del lenguaje",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 8,
+      "nombre": "Errores",
+      "fase": "Fase 1 — Fundamentos del lenguaje",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 9,
+      "nombre": "Git I",
+      "fase": "Fase 2 — Herramientas de developer",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 10,
+      "nombre": "Git II",
+      "fase": "Fase 2 — Herramientas de developer",
+      "lecciones": 8,
+      "dominados": []
+    },
+    {
+      "numero": 11,
+      "nombre": "Proyecto profesional",
+      "fase": "Fase 2 — Herramientas de developer",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 12,
+      "nombre": "Testing",
+      "fase": "Fase 2 — Herramientas de developer",
+      "lecciones": 10,
+      "dominados": []
+    },
+    {
+      "numero": 13,
+      "nombre": "Debugging",
+      "fase": "Fase 2 — Herramientas de developer",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 14,
+      "nombre": "Clean code",
+      "fase": "Fase 3 — Diseño de software",
+      "lecciones": 10,
+      "dominados": []
+    },
+    {
+      "numero": 15,
+      "nombre": "Programación orientada a objetos",
+      "fase": "Fase 3 — Diseño de software",
+      "lecciones": 10,
+      "dominados": []
+    },
+    {
+      "numero": 16,
+      "nombre": "SOLID e interfaces",
+      "fase": "Fase 3 — Diseño de software",
+      "lecciones": 8,
+      "dominados": []
+    },
+    {
+      "numero": 17,
+      "nombre": "Tipado",
+      "fase": "Fase 3 — Diseño de software",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 18,
+      "nombre": "Patrones de diseño",
+      "fase": "Fase 3 — Diseño de software",
+      "lecciones": 11,
+      "dominados": []
+    },
+    {
+      "numero": 19,
+      "nombre": "Decoradores y metaprogramación",
+      "fase": "Fase 3 — Diseño de software",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 20,
+      "nombre": "Arrays y strings",
+      "fase": "Fase 4 — Estructuras de datos y algoritmos (nivel entrevista) 🌐",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 21,
+      "nombre": "Stacks, queues y linked lists",
+      "fase": "Fase 4 — Estructuras de datos y algoritmos (nivel entrevista) 🌐",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 22,
+      "nombre": "Recursión, ordenamiento y búsqueda",
+      "fase": "Fase 4 — Estructuras de datos y algoritmos (nivel entrevista) 🌐",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 23,
+      "nombre": "Árboles y heaps",
+      "fase": "Fase 4 — Estructuras de datos y algoritmos (nivel entrevista) 🌐",
+      "lecciones": 8,
+      "dominados": []
+    },
+    {
+      "numero": 24,
+      "nombre": "Grafos",
+      "fase": "Fase 4 — Estructuras de datos y algoritmos (nivel entrevista) 🌐",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 25,
+      "nombre": "Programación dinámica y greedy",
+      "fase": "Fase 4 — Estructuras de datos y algoritmos (nivel entrevista) 🌐",
+      "lecciones": 8,
+      "dominados": []
+    },
+    {
+      "numero": 26,
+      "nombre": "Cómo funciona la web",
+      "fase": "Fase 5 — Backend y web",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 27,
+      "nombre": "APIs REST con FastAPI",
+      "fase": "Fase 5 — Backend y web",
+      "lecciones": 10,
+      "dominados": []
+    },
+    {
+      "numero": 28,
+      "nombre": "Bases de datos",
+      "fase": "Fase 5 — Backend y web",
+      "lecciones": 12,
+      "dominados": []
+    },
+    {
+      "numero": 29,
+      "nombre": "Seguridad",
+      "fase": "Fase 5 — Backend y web",
+      "lecciones": 8,
+      "dominados": []
+    },
+    {
+      "numero": 30,
+      "nombre": "Arquitectura de backend",
+      "fase": "Fase 5 — Backend y web",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 31,
+      "nombre": "Consumir APIs externas",
+      "fase": "Fase 5 — Backend y web",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 32,
+      "nombre": "Concurrencia",
+      "fase": "Fase 6 — Concurrencia y rendimiento",
+      "lecciones": 9,
+      "dominados": []
+    },
+    {
+      "numero": 33,
+      "nombre": "Rendimiento",
+      "fase": "Fase 6 — Concurrencia y rendimiento",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 34,
+      "nombre": "Archivos y formatos",
+      "fase": "Fase 7 — Data engineering",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 35,
+      "nombre": "DataFrames",
+      "fase": "Fase 7 — Data engineering",
+      "lecciones": 9,
+      "dominados": []
+    },
+    {
+      "numero": 36,
+      "nombre": "ETL / ELT",
+      "fase": "Fase 7 — Data engineering",
+      "lecciones": 8,
+      "dominados": []
+    },
+    {
+      "numero": 37,
+      "nombre": "Calidad de datos",
+      "fase": "Fase 7 — Data engineering",
+      "lecciones": 5,
+      "dominados": []
+    },
+    {
+      "numero": 38,
+      "nombre": "Orquestación y dbt",
+      "fase": "Fase 7 — Data engineering",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 39,
+      "nombre": "Modelado analítico",
+      "fase": "Fase 7 — Data engineering",
+      "lecciones": 6,
+      "dominados": []
+    },
+    {
+      "numero": 40,
+      "nombre": "Docker",
+      "fase": "Fase 8 — Producción y system design",
+      "lecciones": 9,
+      "dominados": []
+    },
+    {
+      "numero": 41,
+      "nombre": "CI/CD y operación",
+      "fase": "Fase 8 — Producción y system design",
+      "lecciones": 7,
+      "dominados": []
+    },
+    {
+      "numero": 42,
+      "nombre": "System design I: fundamentos",
+      "fase": "Fase 8 — Producción y system design",
+      "lecciones": 9,
+      "dominados": []
+    },
+    {
+      "numero": 43,
+      "nombre": "System design II: casos",
+      "fase": "Fase 8 — Producción y system design",
+      "lecciones": 8,
+      "dominados": []
+    }
+  ],
+  "errores_abiertos": [],
+  "historial": []
+}
