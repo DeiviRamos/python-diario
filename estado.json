@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "leccion_actual": "1.1 Qué es un programa: compilado vs interpretado, CPython, bytecode, módulo dis",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
-  "racha": 0,
-  "dias_totales": 0,
+  "racha": 2,
+  "dias_totales": 2,
   "total_lecciones": 326,
   "ejercicios": {
-    "correctos": 0,
-    "incorrectos": 0
+    "correctos": 2,
+    "incorrectos": 3
   },
   "casos_reales": {
     "entregados": 0
@@ -322,6 +322,59 @@
       "dominados": []
     }
   ],
-  "errores_abiertos": [],
-  "historial": []
+  "errores_abiertos": [
+    {
+      "id": "E001",
+      "concepto": "Intérprete (CPython) vs JIT (PyPy, V8, JVM)",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-05"
+    },
+    {
+      "id": "E002",
+      "concepto": "Solo los módulos importados dejan .pyc",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-05"
+    },
+    {
+      "id": "E003",
+      "concepto": "SyntaxError (fase compilar) = no se ejecuta ninguna línea",
+      "veces": 1,
+      "nivel": 1,
+      "proximo_repaso": "2026-12-08"
+    },
+    {
+      "id": "E004",
+      "concepto": "Lo previo a un error de ejecución sí corre",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-06"
+    },
+    {
+      "id": "E005",
+      "concepto": "Una comparación produce True/False y se puede devolver directo",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-06"
+    }
+  ],
+  "historial": [
+    {
+      "fecha": "2026-12-04",
+      "leccion": "1.1 Qué es un programa: compilado vs interpretado, CPython, bytecode, módulo dis",
+      "tipo": "leccion+entrevista",
+      "total": 4,
+      "correctos": 1,
+      "respondido": true
+    },
+    {
+      "fecha": "2026-12-05",
+      "leccion": "1.1 Qué es un programa (refuerzo, repetida por error)",
+      "tipo": "leccion",
+      "total": 3,
+      "correctos": 1,
+      "respondido": true
+    }
+  ]
 }

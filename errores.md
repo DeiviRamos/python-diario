@@ -8,3 +8,8 @@ Reglas:
 
 | ID | Fecha | Tema | Qué hice | Por qué está mal | Concepto | Veces | Nivel | Próximo repaso | Estado |
 |---|---|---|---|---|---|---|---|---|---|
+| E001 | 2026-12-04 | 1.1 Intérprete vs JIT | Dije que el eval loop pasa el bytecode a código máquina | El eval loop lee y ejecuta cada instrucción saltando a código C ya compilado; traducir a máquina es lo que hace un JIT | Intérprete (CPython) vs JIT (PyPy, V8, JVM) | 1 | 0 | 2026-12-05 | abierto |
+| E002 | 2026-12-04 | 1.1 Quién genera el .pyc | Dije que util se cachea por tener "funciones ya establecidas" | El .pyc lo escribe el sistema de imports; el script principal corre como __main__ sin pasar por él | Solo los módulos importados dejan .pyc | 1 | 0 | 2026-12-05 | abierto |
+| E003 | 2026-12-04 | 1.1 SyntaxError | Dije que b.py imprimía "hola" antes del SyntaxError | El archivo se parsea completo antes de ejecutar; si el parser falla no corre nada | SyntaxError (fase compilar) = no se ejecuta ninguna línea | 1 | 1 | 2026-12-08 | abierto |
+| E004 | 2026-12-05 | 1.1 Fases compilar/ejecutar | En ej2 dije que solo se imprimía "Antes de calcular" y omití el primer print | Un error de ejecución (NameError) detiene el programa en esa línea, pero todo lo anterior ya corrió | Lo previo a un error de ejecución sí corre | 1 | 0 | 2026-12-06 | abierto |
+| E005 | 2026-12-05 | 1.1 Leer bytecode (dis) | En ej3 traduje COMPARE_OP + RETURN_VALUE como `if falta > 0: return falta` | Sin POP_JUMP_IF_* no hay if; RETURN_VALUE devuelve la cima = el bool de la comparación | Una comparación produce True/False y se puede devolver directo | 1 | 0 | 2026-12-06 | abierto |
