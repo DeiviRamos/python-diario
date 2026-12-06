@@ -24,5 +24,6 @@
 - E006 La lentitud es por instrucción del eval loop, no por compilar — repaso 2026-12-07
 - E007 `rm -f` no salta permisos (eso es `sudo`) — repaso 2026-12-07
 - E008 `~` es absoluta abreviada; relativa = desde el cwd con `..` — repaso 2026-12-07
+- E009 `mv` renombra si el destino no es carpeta — repaso 2026-12-07
 - E003 SyntaxError no ejecuta nada — Nivel 1 · repaso 2026-12-08
 - Hábito 🌐: al predecir salidas, recorrer línea por línea y anotar cada efecto (falló en E004: no vio `dias = 0`)
