@@ -6,7 +6,7 @@
   "dias_totales": 2,
   "total_lecciones": 326,
   "ejercicios": {
-    "correctos": 3,
+    "correctos": 4,
     "incorrectos": 3
   },
   "casos_reales": {
@@ -380,8 +380,8 @@
       "fecha": "2026-12-06",
       "leccion": "⏪ Pendientes de 1.1 + repasos E001, E002, E004",
       "tipo": "pendientes",
-      "total": 6,
-      "correctos": 1,
+      "total": 7,
+      "correctos": 2,
       "respondido": false
     }
   ]
