@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "leccion_actual": "1.1 Qué es un programa: compilado vs interpretado, CPython, bytecode, módulo dis",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
   "racha": 2,
@@ -375,6 +375,14 @@
       "total": 3,
       "correctos": 1,
       "respondido": true
+    },
+    {
+      "fecha": "2026-12-06",
+      "leccion": "⏪ Pendientes de 1.1 + repasos E001, E002, E004",
+      "tipo": "pendientes",
+      "total": 6,
+      "correctos": 0,
+      "respondido": false
     }
   ]
 }
