@@ -7,7 +7,7 @@
   "total_lecciones": 326,
   "ejercicios": {
     "correctos": 6,
-    "incorrectos": 9
+    "incorrectos": 10
   },
   "casos_reales": {
     "entregados": 0
@@ -382,6 +382,13 @@
     {
       "id": "E009",
       "concepto": "mv mueve o renombra según si el destino es carpeta existente",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E010",
+      "concepto": "El cwd es estado: cada cd afecta a los comandos siguientes; subir N niveles = .. N veces",
       "veces": 1,
       "nivel": 0,
       "proximo_repaso": "2026-12-07"
