@@ -6,7 +6,7 @@
   "dias_totales": 3,
   "total_lecciones": 326,
   "ejercicios": {
-    "correctos": 6,
+    "correctos": 7,
     "incorrectos": 10
   },
   "casos_reales": {
@@ -25,7 +25,9 @@
       "nombre": "Cómo corre Python",
       "fase": "Fase 1 — Fundamentos del lenguaje",
       "lecciones": 6,
-      "dominados": []
+      "dominados": [
+        "1.1"
+      ]
     },
     {
       "numero": 2,
@@ -355,8 +357,8 @@
       "id": "E005",
       "concepto": "Una comparación produce True/False y se puede devolver directo",
       "veces": 1,
-      "nivel": 0,
-      "proximo_repaso": "2026-12-06"
+      "nivel": 1,
+      "proximo_repaso": "2026-12-09"
     },
     {
       "id": "E006",
@@ -431,8 +433,8 @@
       "leccion": "1.2a La terminal para developers I: rutas y comandos básicos (extra)",
       "tipo": "leccion-extra",
       "total": 5,
-      "correctos": 1,
-      "respondido": false
+      "correctos": 2,
+      "respondido": true
     }
   ]
 }

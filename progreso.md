@@ -8,19 +8,20 @@
 | Última lección vista | 1.2a Terminal I (2026-12-06, lección extra) · 1.1 cerrada el 2026-12-06 con pendientes resueltos |
 | Racha | 3 días |
 | Días totales | 3 |
-| Lecciones completadas | 1 / 326 (1.1) |
+| Lecciones completadas | 2 / 326 (1.1, 1.2a) |
 | Tickets aprobados | 0 |
 | Casos reales entregados | 1 |
 
 ## Temas dominados
 - Modelo de pila del bytecode: LOAD apila, BINARY_OP saca cima = derecho y siguiente = izquierdo, STORE/RETURN sacan (P1, P1 extra, P2 del 2026-12-06 ✅)
+- Rutas absolutas/relativas, `.` `..`, `cd`/`pwd`/`mkdir -p`/`cp -r` (1.2a)
 - Pipeline tokenizer → parser → compilador → bytecode → VM
 
 ## Temas en refuerzo (repaso espaciado en errores.md)
 - E001 Intérprete (CPython) vs JIT (PyPy, V8, JVM) — Veces 2 · repaso 2026-12-07
 - E002 Solo los módulos importados dejan .pyc (recorrer TODOS los imports) — repaso 2026-12-07
 - E004 Lo previo a un error de ejecución corre; el error detiene lo que sigue — Veces 2 · repaso 2026-12-07
-- E005 Una comparación devuelve True/False directo — repaso incluido en 1.2a
+- E005 Una comparación devuelve True/False directo — Nivel 1 · repaso 2026-12-09
 - E006 La lentitud es por instrucción del eval loop, no por compilar — repaso 2026-12-07
 - E007 `rm -f` no salta permisos (eso es `sudo`) — repaso 2026-12-07
 - E008 `~` es absoluta abreviada; relativa = desde el cwd con `..` — repaso 2026-12-07
