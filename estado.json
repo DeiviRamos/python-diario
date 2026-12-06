@@ -10,7 +10,7 @@
     "incorrectos": 10
   },
   "casos_reales": {
-    "entregados": 0
+    "entregados": 1
   },
   "tickets": {
     "asignados": 0,
@@ -390,6 +390,13 @@
       "id": "E010",
       "concepto": "El cwd es estado: cada cd afecta a los comandos siguientes; subir N niveles = .. N veces",
       "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E011",
+      "concepto": "Nombres exactos: usar Tab y verificar con ls (typos)",
+      "veces": 2,
       "nivel": 0,
       "proximo_repaso": "2026-12-07"
     }

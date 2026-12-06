@@ -10,7 +10,7 @@
 | Días totales | 3 |
 | Lecciones completadas | 1 / 326 (1.1) |
 | Tickets aprobados | 0 |
-| Casos reales entregados | 0 |
+| Casos reales entregados | 1 |
 
 ## Temas dominados
 - Modelo de pila del bytecode: LOAD apila, BINARY_OP saca cima = derecho y siguiente = izquierdo, STORE/RETURN sacan (P1, P1 extra, P2 del 2026-12-06 ✅)
@@ -26,5 +26,6 @@
 - E008 `~` es absoluta abreviada; relativa = desde el cwd con `..` — repaso 2026-12-07
 - E009 `mv` renombra si el destino no es carpeta — repaso 2026-12-07
 - E010 El cwd es estado: cada `cd` afecta lo que sigue; subir N niveles = `..` N veces — repaso 2026-12-07
+- E011 Typos en nombres de archivo: Tab + verificar con `ls` (Veces 2) — repaso 2026-12-07
 - E003 SyntaxError no ejecuta nada — Nivel 1 · repaso 2026-12-08
 - Hábito 🌐: al predecir salidas, recorrer línea por línea y anotar cada efecto (falló en E004: no vio `dias = 0`; en E002 omitió config; en ej4 de 1.2a omitió un paso) — patrón recurrente
