@@ -7,7 +7,7 @@
   "total_lecciones": 326,
   "ejercicios": {
     "correctos": 6,
-    "incorrectos": 7
+    "incorrectos": 8
   },
   "casos_reales": {
     "entregados": 0
@@ -368,6 +368,13 @@
     {
       "id": "E007",
       "concepto": "rm -f = sin confirmación ni avisos ≠ sudo (permisos de admin)",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E008",
+      "concepto": "~ es una ruta absoluta abreviada; relativa = desde el cwd con ..",
       "veces": 1,
       "nivel": 0,
       "proximo_repaso": "2026-12-07"
