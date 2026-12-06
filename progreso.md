@@ -4,17 +4,29 @@
 |---|---|
 | Fase actual | Fase 1 — Fundamentos del lenguaje |
 | Módulo actual | 1 — Cómo corre Python [PY] [TEST] |
-| Lección actual | 1.1 Qué es un programa: compilado vs interpretado, CPython, bytecode, módulo `dis` 🌐 |
-| Última lección vista | 1.1 Qué es un programa [PY] 🌐 (2026-12-04, reforzada 2026-12-05) — pendientes: 2b, entrevista, chequeo de pila |
-| Racha | 2 días |
-| Días totales | 2 |
-| Lecciones completadas | 0 / 326 |
+| Lección actual | 1.2a La terminal para developers I: rutas y comandos básicos [PY] 🌐 |
+| Última lección vista | 1.2a Terminal I (2026-12-06, lección extra) · 1.1 cerrada el 2026-12-06 con pendientes resueltos |
+| Racha | 3 días |
+| Días totales | 3 |
+| Lecciones completadas | 2 / 326 (1.1, 1.2a) |
 | Tickets aprobados | 0 |
-| Casos reales entregados | 0 |
+| Casos reales entregados | 1 |
 
 ## Temas dominados
-_(todavía ninguno)_
+- Modelo de pila del bytecode: LOAD apila, BINARY_OP saca cima = derecho y siguiente = izquierdo, STORE/RETURN sacan (P1, P1 extra, P2 del 2026-12-06 ✅)
+- Rutas absolutas/relativas, `.` `..`, `cd`/`pwd`/`mkdir -p`/`cp -r` (1.2a)
+- Pipeline tokenizer → parser → compilador → bytecode → VM
 
-## Temas en refuerzo
-- Modelo de pila del bytecode (LOAD_* apila, BINARY_OP saca 2 y apila)
-- E001 intérprete vs JIT · E002 quién genera el .pyc · E003 SyntaxError no ejecuta nada · E004 lo previo a un error de ejecución sí corre · E005 devolver una comparación directo
+## Temas en refuerzo (repaso espaciado en errores.md)
+- E001 Intérprete (CPython) vs JIT (PyPy, V8, JVM) — Veces 2 · repaso 2026-12-07
+- E002 Solo los módulos importados dejan .pyc (recorrer TODOS los imports) — repaso 2026-12-07
+- E004 Lo previo a un error de ejecución corre; el error detiene lo que sigue — Veces 2 · repaso 2026-12-07
+- E005 Una comparación devuelve True/False directo — Nivel 1 · repaso 2026-12-09
+- E006 La lentitud es por instrucción del eval loop, no por compilar — repaso 2026-12-07
+- E007 `rm -f` no salta permisos (eso es `sudo`) — repaso 2026-12-07
+- E008 `~` es absoluta abreviada; relativa = desde el cwd con `..` — repaso 2026-12-07
+- E009 `mv` renombra si el destino no es carpeta — repaso 2026-12-07
+- E010 El cwd es estado: cada `cd` afecta lo que sigue; subir N niveles = `..` N veces — repaso 2026-12-07
+- E011 Typos en nombres de archivo: Tab + verificar con `ls` (Veces 2) — repaso 2026-12-07
+- E003 SyntaxError no ejecuta nada — Nivel 1 · repaso 2026-12-08
+- Hábito 🌐: al predecir salidas, recorrer línea por línea y anotar cada efecto (falló en E004: no vio `dias = 0`; en E002 omitió config; en ej4 de 1.2a omitió un paso) — patrón recurrente

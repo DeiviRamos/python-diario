@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-05",
-  "leccion_actual": "1.1 Qué es un programa: compilado vs interpretado, CPython, bytecode, módulo dis",
+  "actualizado": "2026-12-06",
+  "leccion_actual": "1.2a La terminal para developers I: rutas y comandos básicos",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
-  "racha": 2,
-  "dias_totales": 2,
+  "racha": 3,
+  "dias_totales": 3,
   "total_lecciones": 326,
   "ejercicios": {
-    "correctos": 2,
-    "incorrectos": 3
+    "correctos": 7,
+    "incorrectos": 10
   },
   "casos_reales": {
-    "entregados": 0
+    "entregados": 1
   },
   "tickets": {
     "asignados": 0,
@@ -25,7 +25,9 @@
       "nombre": "Cómo corre Python",
       "fase": "Fase 1 — Fundamentos del lenguaje",
       "lecciones": 6,
-      "dominados": []
+      "dominados": [
+        "1.1"
+      ]
     },
     {
       "numero": 2,
@@ -326,16 +328,16 @@
     {
       "id": "E001",
       "concepto": "Intérprete (CPython) vs JIT (PyPy, V8, JVM)",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-05"
+      "proximo_repaso": "2026-12-07"
     },
     {
       "id": "E002",
       "concepto": "Solo los módulos importados dejan .pyc",
       "veces": 1,
       "nivel": 0,
-      "proximo_repaso": "2026-12-05"
+      "proximo_repaso": "2026-12-07"
     },
     {
       "id": "E003",
@@ -347,16 +349,58 @@
     {
       "id": "E004",
       "concepto": "Lo previo a un error de ejecución sí corre",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-06"
+      "proximo_repaso": "2026-12-07"
     },
     {
       "id": "E005",
       "concepto": "Una comparación produce True/False y se puede devolver directo",
       "veces": 1,
+      "nivel": 1,
+      "proximo_repaso": "2026-12-09"
+    },
+    {
+      "id": "E006",
+      "concepto": "Costo por instrucción del eval loop (no de la compilación)",
+      "veces": 1,
       "nivel": 0,
-      "proximo_repaso": "2026-12-06"
+      "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E007",
+      "concepto": "rm -f = sin confirmación ni avisos ≠ sudo (permisos de admin)",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E008",
+      "concepto": "~ es una ruta absoluta abreviada; relativa = desde el cwd con ..",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E009",
+      "concepto": "mv mueve o renombra según si el destino es carpeta existente",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E010",
+      "concepto": "El cwd es estado: cada cd afecta a los comandos siguientes; subir N niveles = .. N veces",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E011",
+      "concepto": "Nombres exactos: usar Tab y verificar con ls (typos)",
+      "veces": 2,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
     }
   ],
   "historial": [
@@ -374,6 +418,22 @@
       "tipo": "leccion",
       "total": 3,
       "correctos": 1,
+      "respondido": true
+    },
+    {
+      "fecha": "2026-12-06",
+      "leccion": "⏪ Pendientes de 1.1 + repasos E001, E002, E004",
+      "tipo": "pendientes",
+      "total": 7,
+      "correctos": 3,
+      "respondido": true
+    },
+    {
+      "fecha": "2026-12-06",
+      "leccion": "1.2a La terminal para developers I: rutas y comandos básicos (extra)",
+      "tipo": "leccion-extra",
+      "total": 5,
+      "correctos": 2,
       "respondido": true
     }
   ]
