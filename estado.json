@@ -364,6 +364,13 @@
       "veces": 1,
       "nivel": 0,
       "proximo_repaso": "2026-12-07"
+    },
+    {
+      "id": "E007",
+      "concepto": "rm -f = sin confirmación ni avisos ≠ sudo (permisos de admin)",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
     }
   ],
   "historial": [
