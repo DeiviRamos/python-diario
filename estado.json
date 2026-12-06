@@ -1,9 +1,9 @@
 {
   "actualizado": "2026-12-06",
-  "leccion_actual": "1.1 Qué es un programa: compilado vs interpretado, CPython, bytecode, módulo dis",
+  "leccion_actual": "1.2a La terminal para developers I: rutas y comandos básicos",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
-  "racha": 2,
-  "dias_totales": 2,
+  "racha": 3,
+  "dias_totales": 3,
   "total_lecciones": 326,
   "ejercicios": {
     "correctos": 5,
@@ -390,6 +390,14 @@
       "total": 7,
       "correctos": 3,
       "respondido": true
+    },
+    {
+      "fecha": "2026-12-06",
+      "leccion": "1.2a La terminal para developers I: rutas y comandos básicos (extra)",
+      "tipo": "leccion-extra",
+      "total": 5,
+      "correctos": 0,
+      "respondido": false
     }
   ]
 }

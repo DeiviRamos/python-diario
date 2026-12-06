@@ -14,7 +14,9 @@ Objetivo: llegar a nivel de software engineer + data engineer top (estándar Met
 
 ### Módulo 1 — Cómo corre Python [PY] [TEST]
 - 1.1 Qué es un programa: compilado vs interpretado, CPython, bytecode, módulo `dis` 🌐
-- 1.2 La terminal para developers: rutas, comandos, stdin/stdout/stderr, exit codes 🌐
+- 1.2 La terminal para developers: rutas, comandos, stdin/stdout/stderr, exit codes 🌐 — dividida en:
+  - 1.2a Rutas y comandos básicos (pwd, ls, cd, mkdir, touch, cat, cp, mv, rm) 🌐
+  - 1.2b stdin/stdout/stderr, redirecciones, pipes y exit codes 🌐
 - 1.3 REPL vs scripts, `python archivo.py`, `if __name__ == "__main__"`
 - 1.4 Entornos virtuales: por qué existen, venv, pip, uv, requirements vs lockfile 🌐
 - 1.5 Tu primer test: `assert`, pytest, ciclo rojo → verde 🌐
