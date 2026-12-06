@@ -7,7 +7,7 @@
   "total_lecciones": 326,
   "ejercicios": {
     "correctos": 5,
-    "incorrectos": 3
+    "incorrectos": 4
   },
   "casos_reales": {
     "entregados": 0
@@ -326,9 +326,9 @@
     {
       "id": "E001",
       "concepto": "Intérprete (CPython) vs JIT (PyPy, V8, JVM)",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-05"
+      "proximo_repaso": "2026-12-07"
     },
     {
       "id": "E002",
@@ -357,6 +357,13 @@
       "veces": 1,
       "nivel": 0,
       "proximo_repaso": "2026-12-06"
+    },
+    {
+      "id": "E006",
+      "concepto": "Costo por instrucción del eval loop (no de la compilación)",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-07"
     }
   ],
   "historial": [
