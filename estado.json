@@ -7,7 +7,7 @@
   "total_lecciones": 326,
   "ejercicios": {
     "correctos": 5,
-    "incorrectos": 4
+    "incorrectos": 7
   },
   "casos_reales": {
     "entregados": 0
@@ -335,7 +335,7 @@
       "concepto": "Solo los módulos importados dejan .pyc",
       "veces": 1,
       "nivel": 0,
-      "proximo_repaso": "2026-12-05"
+      "proximo_repaso": "2026-12-07"
     },
     {
       "id": "E003",
@@ -347,9 +347,9 @@
     {
       "id": "E004",
       "concepto": "Lo previo a un error de ejecución sí corre",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-06"
+      "proximo_repaso": "2026-12-07"
     },
     {
       "id": "E005",
@@ -389,7 +389,7 @@
       "tipo": "pendientes",
       "total": 7,
       "correctos": 3,
-      "respondido": false
+      "respondido": true
     }
   ]
 }
