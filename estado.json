@@ -6,7 +6,7 @@
   "dias_totales": 3,
   "total_lecciones": 326,
   "ejercicios": {
-    "correctos": 5,
+    "correctos": 6,
     "incorrectos": 7
   },
   "casos_reales": {
@@ -403,7 +403,7 @@
       "leccion": "1.2a La terminal para developers I: rutas y comandos básicos (extra)",
       "tipo": "leccion-extra",
       "total": 5,
-      "correctos": 0,
+      "correctos": 1,
       "respondido": false
     }
   ]
