@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-08",
   "leccion_actual": "1.2a La terminal para developers I: rutas y comandos básicos",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
   "racha": 3,
@@ -435,6 +435,14 @@
       "total": 5,
       "correctos": 2,
       "respondido": true
+    },
+    {
+      "fecha": "2026-12-08",
+      "leccion": "1.2a-R Refuerzo terminal: shell y sistema de archivos por dentro (cwd, ~, mv/cp/rm, permisos)",
+      "tipo": "leccion-refuerzo",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
     }
   ]
 }
