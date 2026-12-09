@@ -6,7 +6,7 @@
   "dias_totales": 3,
   "total_lecciones": 326,
   "ejercicios": {
-    "correctos": 7,
+    "correctos": 8,
     "incorrectos": 12
   },
   "casos_reales": {
@@ -413,6 +413,13 @@
       "id": "E013",
       "concepto": "cd con ruta de varios tramos los recorre todos: quedas en el último",
       "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-10"
+    },
+    {
+      "id": "E014",
+      "concepto": "Calidad: responder todas las partes del enunciado (checklist)",
+      "veces": 3,
       "nivel": 0,
       "proximo_repaso": "2026-12-10"
     }

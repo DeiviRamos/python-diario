@@ -15,6 +15,7 @@
 ## Temas dominados
 - Modelo de pila del bytecode: LOAD apila, BINARY_OP saca cima = derecho y siguiente = izquierdo, STORE/RETURN sacan (P1, P1 extra, P2 del 2026-12-06 ✅)
 - Rutas absolutas/relativas, `.` `..`, `cd`/`pwd`/`mkdir -p`/`cp -r` (1.2a)
+- `mv` mueve / renombra / sobrescribe / falla según el destino (ej3 2026-12-07 ✅)
 - Pipeline tokenizer → parser → compilador → bytecode → VM
 
 ## Temas en refuerzo (repaso espaciado en errores.md)
@@ -30,5 +31,6 @@
 - E011 Typos en nombres de archivo: Tab + verificar con `ls` (Veces 2) — repaso 2026-12-07
 - E012 Sin comillas escritas, cada palabra separada por espacio es un argumento aparte — repaso 2026-12-10
 - E013 `cd a/b` recorre todos los tramos: quedas en `b` — repaso 2026-12-10
+- E014 🌐 Calidad: responder todo lo que pide el enunciado (checklist) — Veces 3 · repaso 2026-12-10
 - E003 SyntaxError no ejecuta nada — Nivel 1 · repaso 2026-12-08
 - Hábito 🌐: al predecir salidas, recorrer línea por línea y anotar cada efecto (falló en E004: no vio `dias = 0`; en E002 omitió config; en ej4 de 1.2a omitió un paso) — patrón recurrente
