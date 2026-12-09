@@ -405,7 +405,7 @@
     {
       "id": "E012",
       "concepto": "Corte por espacios: sin comillas escritas, cada palabra es un argumento aparte",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
       "proximo_repaso": "2026-12-10"
     },
