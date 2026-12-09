@@ -5,9 +5,9 @@
 | Fase actual | Fase 1 — Fundamentos del lenguaje |
 | Módulo actual | 1 — Cómo corre Python [PY] [TEST] |
 | Lección actual | 1.2a (refuerzo, 2026-12-07) Qué hace el shell con tu línea [PY] 🌐 — sigue 1.2b cuando quede bien resuelta |
-| Última lección vista | 1.2a Terminal I (2026-12-06, lección extra) · 1.1 cerrada el 2026-12-06 con pendientes resueltos |
-| Racha | 3 días |
-| Días totales | 3 |
+| Última lección vista | 1.2a refuerzo (2026-12-07, respondida parcial el 2026-12-09: faltan repasos E001, E004, E011) |
+| Racha | 4 días |
+| Días totales | 4 |
 | Lecciones completadas | 2 / 326 (1.1, 1.2a) |
 | Tickets aprobados | 0 |
 | Casos reales entregados | 2 |

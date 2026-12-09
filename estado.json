@@ -2,8 +2,8 @@
   "actualizado": "2026-12-09",
   "leccion_actual": "1.2a La terminal para developers I: rutas y comandos básicos",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
-  "racha": 3,
-  "dias_totales": 3,
+  "racha": 4,
+  "dias_totales": 4,
   "total_lecciones": 326,
   "ejercicios": {
     "correctos": 8,
@@ -462,8 +462,13 @@
       "leccion": "1.2a (refuerzo) Qué hace el shell con tu línea: expansión, argumentos, cwd como estado, mv y permisos",
       "tipo": "leccion-refuerzo",
       "total": 7,
-      "correctos": 0,
-      "respondido": false
+      "correctos": 1,
+      "respondido": true,
+      "pendientes": [
+        "Repaso E001",
+        "Repaso E004",
+        "Repaso E011"
+      ]
     }
   ]
 }
