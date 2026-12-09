@@ -7,7 +7,7 @@
   "total_lecciones": 326,
   "ejercicios": {
     "correctos": 8,
-    "incorrectos": 12
+    "incorrectos": 13
   },
   "casos_reales": {
     "entregados": 1
@@ -370,9 +370,9 @@
     {
       "id": "E007",
       "concepto": "rm -f = sin confirmación ni avisos ≠ sudo (permisos de admin)",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-07"
+      "proximo_repaso": "2026-12-10"
     },
     {
       "id": "E008",

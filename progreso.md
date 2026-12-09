@@ -24,7 +24,7 @@
 - E004 Lo previo a un error de ejecución corre; el error detiene lo que sigue — Veces 2 · repaso 2026-12-07
 - E005 Una comparación devuelve True/False directo — Nivel 1 · repaso 2026-12-09
 - E006 La lentitud es por instrucción del eval loop, no por compilar — repaso 2026-12-07
-- E007 `rm -f` no salta permisos (eso es `sudo`) — repaso 2026-12-07
+- E007 `rm -f` no salta permisos (eso es `sudo`) y no reclama si el archivo no existe — Veces 2 · repaso 2026-12-10
 - E008 `~` es absoluta abreviada; relativa = desde el cwd con `..` — repaso 2026-12-07
 - E009 `mv` renombra si el destino no es carpeta — repaso 2026-12-07
 - E010 El cwd es estado: cada `cd` afecta lo que sigue; subir N niveles = `..` N veces — Veces 2 · repaso 2026-12-10
