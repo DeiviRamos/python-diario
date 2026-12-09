@@ -10,7 +10,7 @@
     "incorrectos": 13
   },
   "casos_reales": {
-    "entregados": 1
+    "entregados": 2
   },
   "tickets": {
     "asignados": 0,
@@ -398,9 +398,9 @@
     {
       "id": "E011",
       "concepto": "Nombres exactos: usar Tab y verificar con ls (typos)",
-      "veces": 2,
+      "veces": 3,
       "nivel": 0,
-      "proximo_repaso": "2026-12-07"
+      "proximo_repaso": "2026-12-10"
     },
     {
       "id": "E012",
