@@ -7,7 +7,7 @@
   "total_lecciones": 326,
   "ejercicios": {
     "correctos": 7,
-    "incorrectos": 11
+    "incorrectos": 12
   },
   "casos_reales": {
     "entregados": 1
@@ -391,9 +391,9 @@
     {
       "id": "E010",
       "concepto": "El cwd es estado: cada cd afecta a los comandos siguientes; subir N niveles = .. N veces",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-07"
+      "proximo_repaso": "2026-12-10"
     },
     {
       "id": "E011",
@@ -405,6 +405,13 @@
     {
       "id": "E012",
       "concepto": "Corte por espacios: sin comillas escritas, cada palabra es un argumento aparte",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-10"
+    },
+    {
+      "id": "E013",
+      "concepto": "cd con ruta de varios tramos los recorre todos: quedas en el último",
       "veces": 1,
       "nivel": 0,
       "proximo_repaso": "2026-12-10"
