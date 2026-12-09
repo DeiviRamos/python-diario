@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-09",
   "leccion_actual": "1.2a La terminal para developers I: rutas y comandos básicos",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
   "racha": 3,
   "dias_totales": 3,
-  "total_lecciones": 326,
+  "total_lecciones": 327,
   "ejercicios": {
     "correctos": 7,
     "incorrectos": 10
@@ -24,7 +24,7 @@
       "numero": 1,
       "nombre": "Cómo corre Python",
       "fase": "Fase 1 — Fundamentos del lenguaje",
-      "lecciones": 6,
+      "lecciones": 8,
       "dominados": [
         "1.1"
       ]
@@ -435,6 +435,14 @@
       "total": 5,
       "correctos": 2,
       "respondido": true
+    },
+    {
+      "fecha": "2026-12-09",
+      "leccion": "1.2b La terminal para developers II: stdin, stdout, stderr y redirecciones",
+      "tipo": "leccion",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
     }
   ]
 }

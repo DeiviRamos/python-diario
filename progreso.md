@@ -4,11 +4,11 @@
 |---|---|
 | Fase actual | Fase 1 — Fundamentos del lenguaje |
 | Módulo actual | 1 — Cómo corre Python [PY] [TEST] |
-| Lección actual | 1.2a La terminal para developers I: rutas y comandos básicos [PY] 🌐 |
+| Lección actual | 1.2b La terminal para developers II: stdin, stdout, stderr y redirecciones [PY] 🌐 (enviada 2026-12-09) |
 | Última lección vista | 1.2a Terminal I (2026-12-06, lección extra) · 1.1 cerrada el 2026-12-06 con pendientes resueltos |
 | Racha | 3 días |
 | Días totales | 3 |
-| Lecciones completadas | 2 / 326 (1.1, 1.2a) |
+| Lecciones completadas | 2 / 327 (1.1, 1.2a) |
 | Tickets aprobados | 0 |
 | Casos reales entregados | 1 |
 

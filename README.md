@@ -21,7 +21,7 @@ Rutina diaria de Deivi para llegar a nivel de software engineer + data engineer 
 
 | Archivo | Qué es |
 |---|---|
-| `plan.md` | Las 326 lecciones: 8 fases, 43 módulos |
+| `plan.md` | Las 327 lecciones: 8 fases, 43 módulos |
 | `PROMPT.md` | Instrucciones del profesor (tarea programada) |
 | `progreso.md` | Dónde voy |
 | `errores.md` | Errores con repaso espaciado |
