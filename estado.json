@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06",
-  "leccion_actual": "1.2a La terminal para developers I: rutas y comandos básicos",
+  "actualizado": "2026-12-10",
+  "leccion_actual": "1.2b La terminal para developers II: stdin/stdout/stderr y redirecciones",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
   "racha": 3,
   "dias_totales": 3,
@@ -435,6 +435,14 @@
       "total": 5,
       "correctos": 2,
       "respondido": true
+    },
+    {
+      "fecha": "2026-12-10",
+      "leccion": "1.2b La terminal para developers II: stdin/stdout/stderr y redirecciones",
+      "tipo": "leccion",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
     }
   ]
 }
