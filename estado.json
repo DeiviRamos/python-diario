@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "leccion_actual": "1.2a La terminal para developers I: rutas y comandos básicos",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
   "racha": 3,
@@ -455,6 +455,14 @@
     {
       "fecha": "2026-12-15",
       "leccion": "⏪ Pendientes de 1.2b + repasos E001, E004, E011",
+      "tipo": "pendientes",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-16",
+      "leccion": "⏪ Pendientes de 1.2b + repasos E006, E008, E009",
       "tipo": "pendientes",
       "total": 7,
       "correctos": 0,
