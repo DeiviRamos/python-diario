@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-23",
-  "leccion_actual": "1.2a La terminal para developers I: rutas y comandos básicos",
+  "actualizado": "2026-12-24",
+  "leccion_actual": "1.2b La terminal para developers II: stdin/stdout/stderr, redirecciones, pipes y exit codes",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
-  "racha": 3,
-  "dias_totales": 3,
+  "racha": 4,
+  "dias_totales": 4,
   "total_lecciones": 326,
   "ejercicios": {
-    "correctos": 7,
-    "incorrectos": 10
+    "correctos": 8,
+    "incorrectos": 13
   },
   "casos_reales": {
-    "entregados": 1
+    "entregados": 2
   },
   "tickets": {
     "asignados": 0,
@@ -370,9 +370,9 @@
     {
       "id": "E007",
       "concepto": "rm -f = sin confirmación ni avisos ≠ sudo (permisos de admin)",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-07"
+      "proximo_repaso": "2026-12-10"
     },
     {
       "id": "E008",
@@ -391,16 +391,37 @@
     {
       "id": "E010",
       "concepto": "El cwd es estado: cada cd afecta a los comandos siguientes; subir N niveles = .. N veces",
-      "veces": 1,
+      "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-07"
+      "proximo_repaso": "2026-12-10"
     },
     {
       "id": "E011",
       "concepto": "Nombres exactos: usar Tab y verificar con ls (typos)",
+      "veces": 3,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-10"
+    },
+    {
+      "id": "E012",
+      "concepto": "Corte por espacios: sin comillas escritas, cada palabra es un argumento aparte",
       "veces": 2,
       "nivel": 0,
-      "proximo_repaso": "2026-12-07"
+      "proximo_repaso": "2026-12-10"
+    },
+    {
+      "id": "E013",
+      "concepto": "cd con ruta de varios tramos los recorre todos: quedas en el último",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-10"
+    },
+    {
+      "id": "E014",
+      "concepto": "Calidad: responder todas las partes del enunciado (checklist)",
+      "veces": 3,
+      "nivel": 0,
+      "proximo_repaso": "2026-12-10"
     }
   ],
   "historial": [
@@ -434,6 +455,14 @@
       "tipo": "leccion-extra",
       "total": 5,
       "correctos": 2,
+      "respondido": true
+    },
+    {
+      "fecha": "2026-12-07",
+      "leccion": "1.2a (refuerzo) Qué hace el shell con tu línea: expansión, argumentos, cwd como estado, mv y permisos",
+      "tipo": "leccion-refuerzo",
+      "total": 7,
+      "correctos": 1,
       "respondido": true
     },
     {
@@ -486,6 +515,14 @@
     },
     {
       "fecha": "2026-12-23",
+      "leccion": "⏪ Pendientes de 1.2b + repasos E001, E004, E011",
+      "tipo": "pendientes",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-24",
       "leccion": "⏪ Pendientes de 1.2b + repasos E001, E004, E011",
       "tipo": "pendientes",
       "total": 7,
