@@ -5,7 +5,7 @@
 | Fase actual | Fase 1 — Fundamentos del lenguaje |
 | Módulo actual | 1 — Cómo corre Python [PY] [TEST] |
 | Lección actual | 1.2b stdin/stdout/stderr, redirecciones, pipes y exit codes [PY] 🌐 — enviada el 2026-12-11, ejercicios pendientes |
-| Última lección vista | 1.2a refuerzo (2026-12-07, respondida el 2026-12-09; sus repasos E001, E004, E011 siguen en la sesión del 2026-12-24) |
+| Última lección vista | 1.2a refuerzo (2026-12-07, respondida el 2026-12-09; sus repasos E001, E004, E011 siguen en la sesión del 2026-12-25) |
 | Racha | 4 días |
 | Días totales | 4 |
 | Lecciones completadas | 2 / 326 (1.1, 1.2a) |
