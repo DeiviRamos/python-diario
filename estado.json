@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "leccion_actual": "1.2b La terminal para developers II: stdin/stdout/stderr, redirecciones, pipes y exit codes",
   "fase_actual": "Fase 1 — Fundamentos del lenguaje",
   "racha": 4,
@@ -564,6 +564,14 @@
     {
       "fecha": "2026-12-29",
       "leccion": "⏪ Pendientes de 1.2b + repasos E001, E004, E008",
+      "tipo": "pendientes",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-30",
+      "leccion": "⏪ Pendientes de 1.2b + repasos E001, E004, E006",
       "tipo": "pendientes",
       "total": 7,
       "correctos": 0,
